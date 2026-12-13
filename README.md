@@ -13,3 +13,9 @@ Modified apps are unofficial third-party builds. Prefer official Google Play ver
 - TikTok: https://www.tiktok.com/@modzyra
 - HackerNoon: https://hackernoon.com/u/modzyra
 - Substack: https://modzyraapknotes.substack.com/
+- DEV Community: https://dev.to/modzyra
+- Hashnode: https://modzyra.hashnode.dev
+- Linktree: https://linktr.ee/modzyracom
+
+
+
