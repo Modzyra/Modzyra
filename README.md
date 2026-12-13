@@ -17,3 +17,4 @@ Modified apps are unofficial third-party builds. Prefer official Google Play ver
 - Hashnode: https://modzyra.hashnode.dev
 - Linktree: https://linktr.ee/modzyracom
 - Peerlist: https://peerlist.io/modzyra
+- daily.dev: https://daily.dev/modzyra
