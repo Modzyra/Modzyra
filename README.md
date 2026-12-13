@@ -1,16 +1,15 @@
-## Hi there 👋
+### Modzyra
 
-<!--
-**Modzyra/Modzyra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android app guides, version information and honest comparisons — including the risks and limitations of modified apps.
 
-Here are some ideas to get you started:
+- Website: https://modzyra.com/
+- How we review APK listings: https://modzyra.com/testing-methodology/
+- Safety checklist repo: https://github.com/Modzyra/android-apk-safety-checklist
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Modified apps are unofficial third-party builds. Prefer official Google Play versions where available. Independent; not affiliated with Google, Google Play or app developers.
+
+### Elsewhere
+
+- TikTok: https://www.tiktok.com/@modzyra
+- HackerNoon: https://hackernoon.com/u/modzyra
+- Substack: https://modzyraapknotes.substack.com/
